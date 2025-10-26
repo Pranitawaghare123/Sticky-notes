@@ -1,0 +1,123 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    background-color: black;
+}
+
+.create {
+    height: 4%;
+    width: 7%;
+    position: fixed;
+    left: 83%;
+    top: 5%;
+    background-color: rgb(32, 58, 44);
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 24px;
+}
+
+.create img {
+    margin-top: 2px;
+    height: 22px;
+    width: 22px;
+    border-radius: 24px;
+
+}
+
+.create button {
+    font-size: 22px;
+    font-weight: 600;
+    background-color: rgb(32, 58, 44);
+    border: none;
+    outline: none;
+    color: aliceblue;
+    text-transform: capitalize;
+}
+
+.notes {
+    height: 15vh;
+    width: 20vw;
+    background-color: yellowgreen;
+    border-radius: 10px;
+    border: solid 1px rgb(126, 122, 122);
+    margin: 20px;
+    padding: 10px;
+    position: absolute;
+    cursor: grab;
+    user-select: none;
+    transition: box-shadow 0.2s;
+}
+.notes.pinned {
+  border: 2px solid rgb(143, 132, 66);
+  box-shadow: 5 5 10px rgb(140, 128, 57);
+  cursor: default; /* not draggable */
+}
+.header {
+    margin-top: auto;
+    color: rgb(4, 4, 4);
+    font-size: 20px;
+}
+
+.notes p {
+    margin-top: 5px;
+    margin-left: 4px;
+    color: rgb(33, 32, 32);
+}
+
+.img {
+    height: 22px;
+    width: 22px;
+    position: relative;
+    top: 15%;
+    left: 90%
+}
+
+.color {
+    height: 25px;
+    width: 25px;
+    position: relative;
+    top: 18%;
+    left: 68%
+}
+
+.pin {
+    height: 25px;
+    width: 25px;
+    position: relative;
+    top: 18%;
+    left: 45%;
+}
+
+.color-panel {
+  position: absolute;
+  display: none;
+  background: #382b2b;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  flex-wrap: wrap;
+  width: 130px;
+  z-index: 1000;
+}
+
+.color-option {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  margin: 5px;
+  cursor: pointer;
+  border: 2px solid #fff;
+  transition: transform 0.2s;
+}
+.color-option:hover {
+  transform: scale(1.1);
+  border-color: #000;
+}
